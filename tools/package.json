@@ -1,0 +1,10 @@
+{
+  "name": "design-ui-tools",
+  "private": true,
+  "type": "module",
+  "description": "Local design-ui tools, never shipped in a render.",
+  "dependencies": {
+    "@google/design.md": "0.4.0",
+    "culori": "4.0.2"
+  }
+}
